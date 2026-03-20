@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: shopeasy-user-service
+  namespace: dev
+spec:
+  selector:
+    app: shopeasy-user
+  type: ClusterIP
+  ports:
+  - protocol: TCP
+    port: 80
+    targetPort: 8081
